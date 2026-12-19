@@ -64,7 +64,6 @@
 - [Optimizely](https://www.optimizely.com) - An experimentation platform that helps developers build and run A/B tests on websites.
 - [PostHog](https://posthog.com) - An all-in-one, open source platform for building better products.
 - [PreFab](https://prefab.cloud) -  Offers features flags, dynamic log levels and remote config as a service.
-- [Rollgate](https://rollgate.io) - Feature flag management platform with scheduled releases, instant rollback, gradual rollouts, A/B testing and 13 open-source SDKs (Go, Node, Python, Java, .NET, Flutter, React, Vue, Angular, Svelte, React Native, Browser).
 - [Statsig](https://statsig.com) - A software product experimentation tool designed to make A/B testing more useful for more companies.
 - [Tggl](https://tggl.io) - A platform designed for seamless feature flag management and release orchestration, enabling teams to innovate rapidly and efficiently.
 
@@ -73,6 +72,7 @@
 - [ConfigCat](https://configcat.com) - A cloud-based service that lets you release features without code deployments.
 - [DevCycle](https://devcycle.com) - A feature flag management platform built for developers.
 - [LaunchDarkly](https://launchdarkly.com) - A feature management platform that allows software development teams to deliver to their customers.
+- [Rollgate](https://rollgate.io) - A hosted feature flag service with gradual rollouts, scheduled changes, rollback and A/B testing, EU-hosted, with 12 MIT-licensed SDKs and an [OpenFeature provider](https://github.com/rollgate/sdks/tree/main/packages/openfeature-server-provider).
 - [Split](https://www.split.io) - A feature delivery platform that powers feature flag management, software experimentation, and continuous delivery.
 - [CloudBees](https://docs.cloudbees.com) - A cloud-based platform that provides end-to-end automated software delivery.
 - [Harness](https://www.harness.io) - A continuous integration and continuous delivery platform for cloud and on-premise projects.

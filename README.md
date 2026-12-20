@@ -20,6 +20,7 @@
 - ["Feature Flag Implementation Series "](https://samlearnsazure.blog/2019/09/06/learning-about-feature-flags/) - [Sam Smith](https://samlearnsazure.blog) documents their journey implementing feature flags.
 - ["Feature Toggles (aka Feature Flags)"](https://martinfowler.com/articles/feature-toggles.html) - An overview of feature flagging concepts by [Martin Fowler](https://twitter.com/martinfowler).
 - ["Feature Toggles - Why and How to Add to Your Software"](https://youtu.be/-yHZ9uLVSp4) - A tutorial on how to add feature flags to a project by [FreeCodeCamp](https://www.freecodecamp.org/).
+- [Rollout Preflight](https://github.com/langhun1/rollout-preflight): Compare three customer profiles to spot an unintended checkout rollout in this interactive Flagsmith exercise by [@langhun1](https://github.com/langhun1).
 
 ## Fully Open-Source Projects
 

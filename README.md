@@ -65,6 +65,7 @@
 - [Optimizely](https://www.optimizely.com) - An experimentation platform that helps developers build and run A/B tests on websites.
 - [PostHog](https://posthog.com) - An all-in-one, open source platform for building better products.
 - [PreFab](https://prefab.cloud) -  Offers features flags, dynamic log levels and remote config as a service.
+- [Rayaflow](https://rayaflow.mokhaledd12.workers.dev/?utm_source=awesome_ff3) - Hosted feature flag service with a one-line browser SDK, a staging environment promoted to production, and edge-local flag evaluation. Free tier.
 - [Statsig](https://statsig.com) - A software product experimentation tool designed to make A/B testing more useful for more companies.
 - [Tggl](https://tggl.io) - A platform designed for seamless feature flag management and release orchestration, enabling teams to innovate rapidly and efficiently.
 
